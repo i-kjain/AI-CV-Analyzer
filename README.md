@@ -23,7 +23,7 @@
 | 💬 **AI Chat Assistant** | Career guidance, interview prep, resume tips |
 | 👤 **Admin Dashboard** | User management and system analytics |
 | 🌙 **Dark/Light Mode** | Stunning dark UI with light mode toggle |
-| 🔄 **Dual AI Provider** | OpenAI API or local LM Studio |
+| 🔄 **Dual AI Provider** | Grok API or local LM Studio |
 
 ---
 
@@ -154,12 +154,12 @@ DB_PASSWORD=your_password
 # JWT (must be 32+ characters)
 JWT_SECRET=your_super_secret_jwt_key_here
 
-# AI Provider: 'openai' or 'lmstudio'
+# AI Provider: 'GROK' or 'lmstudio'
 AI_PROVIDER=openai
 
 # OpenAI (if using OpenAI)
-OPENAI_API_KEY=sk-your-openai-key
-OPENAI_MODEL=gpt-4o-mini
+OPENAI_API_KEY=sk-your-grok-key
+OPENAI_MODEL=llama-3.1-8b-instant
 
 # LM Studio (if using local LLM)
 LMSTUDIO_BASE_URL=http://localhost:1234/v1
@@ -178,9 +178,9 @@ MAIL_PASSWORD=your_app_password
 
 ### Using OpenAI
 
-1. Get your API key from [platform.openai.com](https://platform.openai.com)
-2. Set `AI_PROVIDER=openai` and `OPENAI_API_KEY=sk-...`
-3. Optionally set `OPENAI_MODEL=gpt-4o-mini` (default) or `gpt-4o`
+1. Get your API key from [platform.openai.com](https://console.groq.com/keys)
+3. Set `AI_PROVIDER=openai` and `OPENAI_API_KEY=gsk-...`
+4. Optionally set `lama-3.1-8b-instant` 
 
 ### Using LM Studio (Local LLM)
 
